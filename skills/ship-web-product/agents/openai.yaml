@@ -1,4 +1,4 @@
 interface:
   display_name: "Ship Web Product"
   short_description: "웹 제품을 제로부터 실제 출시와 운영까지 완성"
-  default_prompt: "$ship-web-product를 사용해 이 웹 제품을 범위 확정부터 검증된 프로덕션 출시까지 완성해줘."
+  default_prompt: "$ship-web-product를 사용해 이 웹 제품을 범위 확정부터 검증된 프로덕션 출시와 첫 운영 확인까지 완성해줘."
